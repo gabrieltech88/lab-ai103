@@ -1,0 +1,37 @@
+# 🔒 Segurança e Credenciais (MUITO IMPORTANTE para Azure/IA)
+.env
+.env.*
+*.env
+secrets.json
+*.pem
+*.key
+
+# 🐍 Ambientes Virtuais Python
+.venv/
+venv/
+env/
+ENV/
+
+# 📦 Cache e Build do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# 📓 Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# 💻 IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🖥️ Sistema Operacional
+.DS_Store
+Thumbs.db
