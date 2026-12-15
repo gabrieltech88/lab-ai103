@@ -35,10 +35,13 @@ response = openai_client.responses.create(
     tool_choice="required"
 )
 
-print(response.output_text);
+print(response.output_text)
 
 #Mas como podemos comprovar programaticamente que o modelo realmente utilizou o Code Interpreter?
 #A propriedade `response.output` contém uma coleção de itens produzidos durante o processamento da solicitação, 
 #incluindo chamadas de ferramentas e mensagens.
 for item in response.output:
-    print(item.type)
+    if item.type == "code_interpreter_call":
+        print(item.status)
+        print(item.code)
+        print(item.container_id)
